@@ -1,4 +1,4 @@
-chạy code này và điều chỉnh tính năng áp mã giảm giá giảm chiết khấu 5% cho đơn hàng trên 150000 và đổi chi phí vận chuyển chuẩn "Thời gian dự kiến 2 - 3 ngày" thành 20000 và "Hỏa tốc 24h" thành 35000
+
 <!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -570,8 +570,8 @@ const PRODUCTS = GROUPS.flatMap(g => g.sizes.map(([size, price]) => ({
 
 /* ---------- 3. VẬN CHUYỂN & MÃ GIẢM GIÁ ---------- */
 const SHIPPING = [
-  { id: "std",  name: "Giao tiêu chuẩn", eta: "Thời gian dự kiến 2 - 3 ngày", fee: 20000 },
-  { id: "fast", name: "Hỏa tốc 24h",     eta: "Giao trong 24 giờ", fee: 35000 }
+  { id: "std",  name: "Giao tiêu chuẩn", eta: "Thời gian dự kiến 2 - 5 ngày", fee: 25000 },
+  { id: "fast", name: "Hỏa tốc 24h",     eta: "Giao trong 24 giờ", fee: 45000 }
 ];
 const COUPON_CODE = "TANDAY2027";
 const COUPON_TIERS = [
